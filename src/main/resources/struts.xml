@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--   !DOCTYPE struts PUBLIC
+    "-//Apache Software Foundation//DTD Struts Configuration 7.0//EN"
+    -->
+
+<struts>
+    <constant name="struts.devMode" value="true" /> <!-- Optional, good for development -->
+
+    <package name="default" namespace="/" extends="struts-default">
+        <!-- Your actions will go here -->
+        <action name="hello" class="com.example.action.HelloWorldAction">
+            <result name="success">/hello.jsp</result>
+        </action>
+    </package>
+</struts>
